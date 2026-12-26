@@ -17,8 +17,8 @@
     "src": "Hong Kong Observatory",
     "url": "https://www.hko.gov.hk/wxinfo/aws/hko_mica/vpa/latest_VPA.jpg",
     "is_online": true,
-    "tested_rtt_ms": 2707,
-    "tested_bytes": 72406
+    "tested_rtt_ms": 2230,
+    "tested_bytes": 42024
   },
   {
     "id": "hk-central-pier",
@@ -38,8 +38,8 @@
     "src": "Hong Kong Observatory",
     "url": "https://www.hko.gov.hk/wxinfo/aws/hko_mica/cp1/latest_CP1.jpg",
     "is_online": true,
-    "tested_rtt_ms": 2710,
-    "tested_bytes": 49171
+    "tested_rtt_ms": 2053,
+    "tested_bytes": 35439
   },
   {
     "id": "hk-victoria-dnl",
@@ -59,8 +59,8 @@
     "src": "Hong Kong Observatory",
     "url": "https://www.hko.gov.hk/wxinfo/aws/hko_mica/dnl/latest_DNL.jpg",
     "is_online": true,
-    "tested_rtt_ms": 2548,
-    "tested_bytes": 39418
+    "tested_rtt_ms": 2068,
+    "tested_bytes": 34489
   },
   {
     "id": "hk-sha-lo-wan",
@@ -80,8 +80,8 @@
     "src": "Hong Kong Observatory",
     "url": "https://www.hko.gov.hk/wxinfo/aws/hko_mica/slw/latest_SLW.jpg",
     "is_online": true,
-    "tested_rtt_ms": 2710,
-    "tested_bytes": 40901
+    "tested_rtt_ms": 2052,
+    "tested_bytes": 32838
   },
   {
     "id": "hk-tai-mo-shan",
@@ -101,8 +101,8 @@
     "src": "Hong Kong Observatory",
     "url": "https://www.hko.gov.hk/wxinfo/aws/hko_mica/tm2/latest_TM2.jpg",
     "is_online": true,
-    "tested_rtt_ms": 2546,
-    "tested_bytes": 23713
+    "tested_rtt_ms": 2067,
+    "tested_bytes": 27414
   },
   {
     "id": "hk-waglan-island",
@@ -122,8 +122,8 @@
     "src": "Hong Kong Observatory",
     "url": "https://www.hko.gov.hk/wxinfo/aws/hko_mica/wgl/latest_WGL.jpg",
     "is_online": true,
-    "tested_rtt_ms": 861,
-    "tested_bytes": 39486
+    "tested_rtt_ms": 841,
+    "tested_bytes": 29271
   },
   {
     "id": "hk-cheung-chau",
@@ -143,8 +143,8 @@
     "src": "Hong Kong Observatory",
     "url": "https://www.hko.gov.hk/wxinfo/aws/hko_mica/cch/latest_CCH.jpg",
     "is_online": true,
-    "tested_rtt_ms": 1023,
-    "tested_bytes": 58606
+    "tested_rtt_ms": 992,
+    "tested_bytes": 44753
   },
   {
     "id": "hk-lamma-island",
@@ -164,8 +164,8 @@
     "src": "Hong Kong Observatory",
     "url": "https://www.hko.gov.hk/wxinfo/aws/hko_mica/lam/latest_LAM.jpg",
     "is_online": true,
-    "tested_rtt_ms": 859,
-    "tested_bytes": 48620
+    "tested_rtt_ms": 825,
+    "tested_bytes": 35948
   },
   {
     "id": "hk-wetland-park",
@@ -185,8 +185,8 @@
     "src": "Hong Kong Observatory",
     "url": "https://www.hko.gov.hk/wxinfo/aws/hko_mica/wlp/latest_WLP.jpg",
     "is_online": true,
-    "tested_rtt_ms": 861,
-    "tested_bytes": 74881
+    "tested_rtt_ms": 982,
+    "tested_bytes": 69147
   },
   {
     "id": "hk-kau-sai-chau",
@@ -206,8 +206,8 @@
     "src": "Hong Kong Observatory",
     "url": "https://www.hko.gov.hk/wxinfo/aws/hko_mica/ks2/latest_KS2.jpg",
     "is_online": true,
-    "tested_rtt_ms": 862,
-    "tested_bytes": 64281
+    "tested_rtt_ms": 850,
+    "tested_bytes": 56981
   },
   {
     "id": "jp-mt-fuji-tarobo",
@@ -227,8 +227,8 @@
     "src": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT)",
     "url": "https://www.cbr.mlit.go.jp/fujisabo/camera/images/00023.jpg",
     "is_online": true,
-    "tested_rtt_ms": 1809,
-    "tested_bytes": 150853
+    "tested_rtt_ms": 1720,
+    "tested_bytes": 273733
   },
   {
     "id": "jp-mt-fuji-fujinomiya",
@@ -248,8 +248,8 @@
     "src": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT)",
     "url": "https://www.cbr.mlit.go.jp/fujisabo/camera/images/00026.jpg",
     "is_online": true,
-    "tested_rtt_ms": 1791,
-    "tested_bytes": 343524
+    "tested_rtt_ms": 1872,
+    "tested_bytes": 493888
   },
   {
     "id": "jp-mt-fuji-fujisawa",
@@ -269,8 +269,8 @@
     "src": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT)",
     "url": "https://www.cbr.mlit.go.jp/fujisabo/camera/images/00024.jpg",
     "is_online": true,
-    "tested_rtt_ms": 1826,
-    "tested_bytes": 359755
+    "tested_rtt_ms": 1573,
+    "tested_bytes": 378952
   },
   {
     "id": "de-zugspitze",
@@ -290,8 +290,8 @@
     "src": "Foto-Webcam.eu",
     "url": "https://www.foto-webcam.eu/webcam/zugspitze-sued/current/400.jpg",
     "is_online": true,
-    "tested_rtt_ms": 894,
-    "tested_bytes": 16561
+    "tested_rtt_ms": 851,
+    "tested_bytes": 62564
   },
   {
     "id": "de-neuschwanstein",
@@ -311,8 +311,8 @@
     "src": "Foto-Webcam.eu",
     "url": "https://www.foto-webcam.eu/webcam/tegelberg/current/400.jpg",
     "is_online": true,
-    "tested_rtt_ms": 882,
-    "tested_bytes": 17050
+    "tested_rtt_ms": 828,
+    "tested_bytes": 46687
   },
   {
     "id": "de-koenigssee",
@@ -332,7 +332,7 @@
     "src": "Foto-Webcam.eu",
     "url": "https://www.foto-webcam.eu/webcam/jenner/current/400.jpg",
     "is_online": false,
-    "tested_rtt_ms": 702,
+    "tested_rtt_ms": 802,
     "tested_bytes": 0
   },
   {
@@ -353,8 +353,8 @@
     "src": "Foto-Webcam.eu",
     "url": "https://www.foto-webcam.eu/webcam/innsbruck/current/400.jpg",
     "is_online": true,
-    "tested_rtt_ms": 716,
-    "tested_bytes": 17782
+    "tested_rtt_ms": 793,
+    "tested_bytes": 38979
   },
   {
     "id": "at-zell-am-see",
@@ -374,8 +374,8 @@
     "src": "Foto-Webcam.eu",
     "url": "https://www.foto-webcam.eu/webcam/zellamsee/current/400.jpg",
     "is_online": true,
-    "tested_rtt_ms": 777,
-    "tested_bytes": 22775
+    "tested_rtt_ms": 698,
+    "tested_bytes": 31328
   },
   {
     "id": "de-wank-mountain",
@@ -395,8 +395,8 @@
     "src": "Foto-Webcam.eu",
     "url": "https://www.foto-webcam.eu/webcam/wank/current/400.jpg",
     "is_online": true,
-    "tested_rtt_ms": 768,
-    "tested_bytes": 15495
+    "tested_rtt_ms": 830,
+    "tested_bytes": 60499
   },
   {
     "id": "us-yellowstone-washburn",
@@ -416,8 +416,8 @@
     "src": "National Park Service (NPS)",
     "url": "https://www.nps.gov/webcams-yell/washburn_sw.jpg",
     "is_online": true,
-    "tested_rtt_ms": 197,
-    "tested_bytes": 229451
+    "tested_rtt_ms": 203,
+    "tested_bytes": 190274
   },
   {
     "id": "us-yellowstone-mammoth",
@@ -437,8 +437,8 @@
     "src": "National Park Service (NPS)",
     "url": "https://www.nps.gov/webcams-yell/mammoth_electric.jpg",
     "is_online": true,
-    "tested_rtt_ms": 161,
-    "tested_bytes": 167652
+    "tested_rtt_ms": 238,
+    "tested_bytes": 190049
   },
   {
     "id": "us-hawaii-kilauea",
@@ -457,8 +457,8 @@
     "cam_name": "KWcam Halemaumau",
     "src": "USGS Hawaiian Volcano Observatory",
     "url": "https://volcanoes.usgs.gov/observatories/hvo/cams/KWcam/images/M.jpg",
-    "is_online": false,
-    "tested_rtt_ms": 7097,
-    "tested_bytes": 0
+    "is_online": true,
+    "tested_rtt_ms": 263,
+    "tested_bytes": 27897
   }
 ]
